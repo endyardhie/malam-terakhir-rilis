@@ -112,6 +112,7 @@ Setiap senjata punya **5 level**, dan tiap level terlihat makin garang. 🔥
 | 📱 Perangkat | Android 7.0 ke atas, 64-bit (arm64) |
 | 📶 Internet | Hanya untuk memeriksa versi baru. Bermain bisa **tanpa internet** |
 | 🌐 Bahasa | 🇮🇩 Indonesia dan 🇬🇧 Inggris |
+| 🔒 Privasi | Tidak ada data pribadi yang dikumpulkan. [Baca kebijakannya](https://endyardhie.github.io/malam-terakhir-rilis/privasi.html) |
 | 🚫 Iklan | Tidak ada iklan yang memotong permainan |
 
 > 🚧 Game ini masih dikembangkan. Tampilan bisa berubah di versi berikutnya.
