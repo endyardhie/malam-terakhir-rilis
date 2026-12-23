@@ -114,7 +114,7 @@ Setiap senjata punya **5 level**, dan tiap level terlihat makin garang. 🔥
 | 🌐 Bahasa | 🇮🇩 Indonesia dan 🇬🇧 Inggris |
 | 🚫 Iklan | Tidak ada iklan yang memotong permainan |
 
-> 🚧 Game ini masih dikembangkan. Sebagian tampilan di halaman ini berasal dari versi yang segera terbit.
+> 🚧 Game ini masih dikembangkan. Tampilan bisa berubah di versi berikutnya.
 
 ---
 
